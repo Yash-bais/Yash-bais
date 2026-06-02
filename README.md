@@ -1,7 +1,7 @@
 # 💫 About Me:
 # Hi, I'm Yash Bais 👋
 
-### Data Engineer & AI Researcher | B.Tech CSE (8.91 CGPA)
+### Data Engineer & AI Researcher | B.Tech CSE (8.95 CGPA)
 I specialize in building scalable data architectures and agentic AI workflows. I’m passionate about moving beyond basic LLM prompts into **Agentic RAG pipelines** and **automated data orchestration**.
 
 - 🛠️ **Current Focus:** Optimizing ETL chunking strategies and Hybrid Search (RRF).
