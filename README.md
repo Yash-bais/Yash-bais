@@ -18,7 +18,7 @@ I specialize in building scalable data architectures and agentic AI workflows. I
 - **Tools:** Docker, Streamlit, Flask, Git.
 
 ### 📊 Performance & Research
-- **CGPA:** 8.91/10.0
+- **CGPA:** 8.95/10.0
 - **Focus:** High-integrity retrieval systems and "LLM-as-a-Judge" evaluation frameworks.
 
 
