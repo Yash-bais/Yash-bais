@@ -12,7 +12,7 @@ I specialize in building scalable data architectures and agentic AI workflows. I
 ---
 
 ### 🛠️ Tech Stack
-- **Languages:** Python , Java , SQL (PostgreSQL, Snowflake-ready).
+- **Languages:** Python , Java , SQL (PostgreSQL, Snowflake).
 - **AI/ML:** RAG Pipelines, LangChain, LangGraph, ChromaDB, Groq.
 - **Data Eng:** Apache Spark, Hadoop, SQL , ETL/ELT.
 - **Tools:** Docker, Streamlit, Flask, Git.
